@@ -1,0 +1,17 @@
+{
+  "alpha": 100,
+  "topmost": true,
+  "paint_delay_ms": 60,
+  "paint_autodetect": true,
+  "paint_resample": "lanczos",
+  "antibot_profile": "normal",
+  "music_layout": "22",
+  "rail_columns": 1,
+  "rail_labels": false,
+  "rail_pos": [
+    -7,
+    96
+  ],
+  "music_instrument": "Piano",
+  "music_speed": 1.75
+}

@@ -1,0 +1,925 @@
+{
+  "meta": {
+    "title": "HeartoDex",
+    "description": "Indexation de la faune et des entités de Heartopia avec filtres combinables.",
+    "categories": {
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Soleil",
+        "Pluie",
+        "Arc-en-ciel"
+      ],
+      "locations": [
+        "Banlieue",
+        "Tour faon",
+        "Moulin à vent",
+        "Tremplin",
+        "Ruines",
+        "Forêt chêne spirituel",
+        "Mer de l'Est",
+        "Village de pêcheur",
+        "Île de la forêt",
+        "Montagne de baleine",
+        "Source thermale",
+        "Lac de la montagne thermale",
+        "Lac de la forêt",
+        "Champs de fleurs",
+        "Event",
+        "Phare",
+        "Plage violette",
+        "Autour des habitations",
+        "Bord de rivière",
+        "Lac volcanique",
+        "Ancienne mer",
+        "Mer de baleine",
+        "Pêche en mer",
+        "Mer calme",
+        "Fleuve d'arbre géant",
+        "Rivière calme",
+        "Lac de banlieue",
+        "Lac de Montagne thermale",
+        "Rivière peu profonde",
+        "Lac dans la prairie"
+      ],
+      "details": [
+        "Sur un buisson",
+        "En vol",
+        "Sur un rocher",
+        "Sommet d'un sapin",
+        "Sur un arbre",
+        "Sur la plage",
+        "Dans le lac",
+        "En bord de lac",
+        "Autour des lacs",
+        "---",
+        "En vol autour des buissons",
+        "Souvent sur les guirlandes",
+        "Troisième phase",
+        "Petite silhouette",
+        "Silhouette moyenne",
+        "Grande silhouette",
+        "Silhouette dorée"
+      ],
+      "types": [
+        "Oiseaux",
+        "Insectes",
+        "Poissons"
+      ]
+    }
+  },
+  "species": [
+    {
+      "name": "Sterne",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Mer de l'Est",
+      "details": "Sur la plage"
+    },
+    {
+      "name": "Grand duc d’Europe",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Tour faon",
+      "details": "Sommet d'un sapin"
+    },
+    {
+      "name": "Abeille charpentière bleue",
+      "type": "Insectes",
+      "schedules": [
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Village de pêcheur",
+      "details": "En vol"
+    },
+    {
+      "name": "Coccinelle asiatique",
+      "type": "Insectes",
+      "schedules": [
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Tour faon",
+      "details": "Sur un buisson"
+    },
+    {
+      "name": "Scarabée doré aux gemmes",
+      "type": "Insectes",
+      "schedules": [
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Soleil"
+      ],
+      "location": "Tremplin",
+      "details": "---"
+    },
+    {
+      "name": "Capricorne des montagnes",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Île de la forêt",
+      "details": "Sur un arbre"
+    },
+    {
+      "name": "Cétoine étoilée",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Montagne de baleine",
+      "details": "Sur un arbre"
+    },
+    {
+      "name": "Calliste septicolore",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Banlieue",
+      "details": "---"
+    },
+    {
+      "name": "Faucon pèlerin",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Source thermale",
+      "details": "---"
+    },
+    {
+      "name": "Hypolimnas vert",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Moulin à vent",
+      "details": "En vol"
+    },
+    {
+      "name": "Canard à tête blanche",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la montagne thermale",
+      "details": "Dans le lac"
+    },
+    {
+      "name": "Guêpier d’Europe",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la montagne thermale",
+      "details": "En bord de lac"
+    },
+    {
+      "name": "Merlebleu de l’Est",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Banlieue",
+      "details": "---"
+    },
+    {
+      "name": "Petit flamant",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la forêt",
+      "details": "Autour des lacs"
+    },
+    {
+      "name": "Lucía",
+      "type": "Oiseaux",
+      "schedules": [
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "My Heart",
+      "details": "Beautifullest"
+    },
+    {
+      "name": "Flamant rose américain",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Champs de fleurs",
+      "details": "Autour des lacs"
+    },
+    {
+      "name": "Ara indigo",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Event",
+      "details": "---"
+    },
+    {
+      "name": "Paon vert",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie",
+        "Soleil"
+      ],
+      "location": "Event",
+      "details": "Uniquement à la phase bonus"
+    },
+    {
+      "name": "Bouvreuil",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Phare",
+      "details": "---"
+    },
+    {
+      "name": "Gobemouche vert-de-gris",
+      "type": "Oiseaux",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Tremplin",
+      "details": "---"
+    },
+    {
+      "name": "Libellule rose",
+      "type": "Insectes",
+      "schedules": [
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Lac de la montagne thermale",
+      "details": "En vol autour des buissons"
+    },
+    {
+      "name": "Papillon bleue céleste",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Plage violette",
+      "details": "En vol"
+    },
+    {
+      "name": "Papillon soleil",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Tour faon",
+      "details": "En vol"
+    },
+    {
+      "name": "Lucanus doré",
+      "type": "Insectes",
+      "schedules": [
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Forêt chêne spirituel",
+      "details": "Sur un arbre"
+    },
+    {
+      "name": "Mélitée léopard",
+      "type": "Insectes",
+      "schedules": [
+        "Soir",
+        "Nuit",
+        "Matin"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Village de pêcheur",
+      "details": "En vol"
+    },
+    {
+      "name": "Lucanus",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Tremplin",
+      "details": "Sur un arbre"
+    },
+    {
+      "name": "Mante à tête conique",
+      "type": "Insectes",
+      "schedules": [
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Ruines",
+      "details": "Sur un buisson"
+    },
+    {
+      "name": "Agrion de Virginie",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la forêt",
+      "details": "En vol autour des buissons"
+    },
+    {
+      "name": "Cétoine étoilée bleue",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Autour des habitations",
+      "details": "Sur un rocher"
+    },
+    {
+      "name": "Coccinelle à 4 étoiles",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la montagne thermale",
+      "details": "Sur un buisson"
+    },
+    {
+      "name": "Coccinelle à 7 points",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Banlieue",
+      "details": "Sur un buisson"
+    },
+    {
+      "name": "Grand paon de nuit",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Event",
+      "details": "En vol"
+    },
+    {
+      "name": "Libellule à queue blanche",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Bord de rivière",
+      "details": "En vol autour des buissons"
+    },
+    {
+      "name": "Libellule tachetée",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Banlieue",
+      "details": "En vol autour des buissons"
+    },
+    {
+      "name": "Chenille porte-case",
+      "type": "Insectes",
+      "schedules": [
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Soleil",
+        "Arc-en-ciel"
+      ],
+      "location": "Tour faon",
+      "details": "Souvent sur les guirlandes"
+    },
+    {
+      "name": "Scarabée Hercule",
+      "type": "Insectes",
+      "schedules": [
+        "Après-midi",
+        "Nuit"
+      ],
+      "weather": [
+        "Soleil",
+        "Arc-en-ciel"
+      ],
+      "location": "Lac volcanique",
+      "details": "---"
+    },
+    {
+      "name": "Pioche arc-en-ciel",
+      "type": "Insectes",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Soleil",
+        "Pluie",
+        "Arc-en-ciel"
+      ],
+      "location": "Event",
+      "details": "Troisième phase"
+    },
+    {
+      "name": "Anguille d'Europe",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Ancienne mer",
+      "details": "Silhouette moyenne"
+    },
+    {
+      "name": "Crabe royal",
+      "type": "Poissons",
+      "schedules": [
+        "Nuit",
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Mer de baleine",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Crabe royal doré",
+      "type": "Poissons",
+      "schedules": [
+        "Nuit",
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Pêche en mer",
+      "details": "Silhouette dorée"
+    },
+    {
+      "name": "Espadon",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Mer de baleine",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Grondin perlon",
+      "type": "Poissons",
+      "schedules": [
+        "Nuit",
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Mer de l'Est",
+      "details": "Silhouette moyenne"
+    },
+    {
+      "name": "Thon rouge",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Mer calme",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Requin mako",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Pêche en mer",
+      "details": "Silhouette dorée"
+    },
+    {
+      "name": "Requin marteau",
+      "type": "Poissons",
+      "schedules": [
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Ancienne mer",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Grande huître perlière",
+      "type": "Poissons",
+      "schedules": [
+        "Nuit",
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Lac de la forêt",
+      "details": "Silhouette moyenne"
+    },
+    {
+      "name": "Huchon",
+      "type": "Poissons",
+      "schedules": [
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Fleuve d'arbre géant",
+      "details": "Silhouette moyenne"
+    },
+    {
+      "name": "Saumon keta",
+      "type": "Poissons",
+      "schedules": [
+        "Nuit",
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel"
+      ],
+      "location": "Rivière calme",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Brochet tacheté",
+      "type": "Poissons",
+      "schedules": [
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de banlieue",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Chabot",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de Montagne thermale",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Épinoche",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Rivière peu profonde",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Koï Papillon",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac dans la prairie",
+      "details": "Grande silhouette"
+    },
+    {
+      "name": "Moule",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de banlieue",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Omble Chevalier",
+      "type": "Poissons",
+      "schedules": [
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de la forêt",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Poisson Rouge",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac dans la prairie",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Têtard",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Lac de Montagne thermale",
+      "details": "Petite silhouette"
+    },
+    {
+      "name": "Pagellus Bogaraveo",
+      "type": "Poissons",
+      "schedules": [
+        "Matin",
+        "Après-midi",
+        "Soir",
+        "Nuit"
+      ],
+      "weather": [
+        "Arc-en-ciel",
+        "Pluie"
+      ],
+      "location": "Mer calme",
+      "details": "Silhouette moyenne"
+    }
+  ]
+}

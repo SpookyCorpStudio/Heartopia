@@ -1,0 +1,28 @@
+{
+  "format": "16:9",
+  "grid_w": 150,
+  "grid_h": 84,
+  "canvas": {
+    "x1": 374,
+    "y1": 265,
+    "x2": 1502,
+    "y2": 894
+  },
+  "carousel": {
+    "nav_left": [
+      1760,
+      326
+    ],
+    "nav_right": [
+      1839,
+      326
+    ],
+    "start_page": 6
+  },
+  "shades": {
+    "x": 1725,
+    "y": 414,
+    "col_spacing": 125,
+    "row_spacing": 93
+  }
+}
